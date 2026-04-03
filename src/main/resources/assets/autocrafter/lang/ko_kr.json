@@ -1,0 +1,10 @@
+{
+    "block.autocrafter.auto_crafter": "자동 조합기",
+    "block.autocrafter.auto_crafter.tooltip.0": "§7바닐라 조합 레시피를 자동으로 처리합니다.",
+    "block.autocrafter.auto_crafter.tooltip.1": "§7조합 패턴 홀더를 장착해 레시피를 설정하세요.",
+
+    "block.autocrafter.crafting_pattern_holder": "조합 패턴 홀더",
+    "block.autocrafter.crafting_pattern_holder.tooltip": "§7자동 조합기에 사용할 3x3 조합 패턴을 저장합니다.",
+
+    "gtceu.recipe_type.auto_crafter": "자동 조합기"
+}

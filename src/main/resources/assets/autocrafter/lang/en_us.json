@@ -1,0 +1,10 @@
+{
+    "block.autocrafter.auto_crafter": "Auto Crafter",
+    "block.autocrafter.auto_crafter.tooltip.0": "§7Crafts vanilla recipes automatically.",
+    "block.autocrafter.auto_crafter.tooltip.1": "§7Place a Crafting Pattern Holder to set the recipe.",
+
+    "block.autocrafter.crafting_pattern_holder": "Crafting Pattern Holder",
+    "block.autocrafter.crafting_pattern_holder.tooltip": "§7Stores a 3x3 crafting pattern for the Auto Crafter.",
+
+    "gtceu.recipe_type.auto_crafter": "Auto Crafter"
+}
